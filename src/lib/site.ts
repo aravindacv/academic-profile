@@ -34,6 +34,7 @@ export const navItems = [
   { path: '/', label: 'Overview' },
   { path: '/research-output/', label: 'Research output' },
   { path: '/projects/', label: 'Projects' },
+  { path: '/patents/', label: 'Patents' },
   { path: '/grants/', label: 'Grants' },
   { path: '/career/', label: 'Career' },
   { path: '/teaching/', label: 'Teaching' },

@@ -1,0 +1,23 @@
+---
+import { getCollection } from 'astro:content';
+import ProfileLayout from '../layouts/ProfileLayout.astro';
+
+const patents = (await getCollection('patents')).map((p) => p.data);
+---
+<ProfileLayout title="Patents" description="Published patent applications by Dr Aravinda C. V.">
+  <div class="page page--full">
+    <section class="section" aria-labelledby="pt">
+      <div class="section-head"><h2 id="pt">Patents</h2></div>
+      <p class="lede">Published Indian patent applications arising from my research in computer vision, IoT and explainable medical imaging.</p>
+      <ul class="card-list grid-2">
+        {patents.map((t) => (
+          <li class="item-card">
+            <h3>{t.title}</h3>
+            <div class="sub">{t.office} · No. {t.number}</div>
+            <p>{t.status}, {t.date}</p>
+          </li>
+        ))}
+      </ul>
+    </section>
+  </div>
+</ProfileLayout>

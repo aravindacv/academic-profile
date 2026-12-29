@@ -9,6 +9,7 @@ const normalise = (p: string) => (p.endsWith('/') ? p : `${p}/`);
 const counts: Record<string, number> = {
   '/research-output/': (await getCollection('publications')).length,
   '/projects/': (await getCollection('projects')).length,
+  '/patents/': (await getCollection('patents')).length,
   '/grants/': (await getCollection('grants')).length,
 };
 
