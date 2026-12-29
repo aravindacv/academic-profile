@@ -40,6 +40,17 @@ const projects = defineCollection({
   }),
 });
 
+const patents = defineCollection({
+  loader: file('src/data/patents.json'),
+  schema: z.object({
+    title: z.string(),
+    number: z.string(),
+    office: z.string(),
+    status: z.string(),
+    date: z.string(),
+  }),
+});
+
 const grants = defineCollection({
   loader: file('src/data/grants.json'),
   schema: z.object({
@@ -68,4 +79,4 @@ const positions = defineCollection({
   }),
 });
 
-export const collections = { publications, projects, grants, positions };
+export const collections = { publications, projects, patents, grants, positions };

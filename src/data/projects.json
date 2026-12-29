@@ -1,82 +1,247 @@
 [
   {
+    "id": "cuk-verified-tutor",
+    "title": "CUK Verified Tutor: Multilingual AI Programming Tutor",
+    "year": 2026,
+    "summary": "A Kazakh, Russian and English programming tutor for Coventry University Kazakhstan that checks the code an open language model generates, using a second model for inference-time verification, before it is shown to students. Benchmarked on all 499 MBPP programming tasks against plain open models, with a second benchmark planned on honest, supportive tutoring responses in all three languages.",
+    "stack": [
+      "Qwen",
+      "PyTorch",
+      "Hugging Face Transformers",
+      "Inference-time verification",
+      "MBPP"
+    ],
+    "tags": [
+      "Education",
+      "LLMs",
+      "NLP"
+    ]
+  },
+  {
+    "id": "ai-chess-coach",
+    "title": "AI Chess Coach for Schoolchildren in Kazakhstan",
+    "year": 2026,
+    "summary": "A multilingual (Kazakh, Russian, English) chess-learning web app developed at Coventry University Kazakhstan. A coaching engine explains every move and mistake, with 276 verified puzzles, three age-based levels, offline use, teacher progress reports, voice support and a neural-network opponent trained on 300,000 real games.",
+    "stack": [
+      "Stockfish",
+      "PyTorch",
+      "Vite",
+      "PWA",
+      "Cloudflare Pages"
+    ],
+    "url": "https://chess-coach-5k6.pages.dev",
+    "tags": [
+      "Education",
+      "AI"
+    ]
+  },
+  {
+    "id": "smartdiab",
+    "title": "SmartDiab: Multimodal AI for Diabetic Complications",
+    "year": 2026,
+    "summary": "Research collaboration with Sultan Qaboos University, Oman, on AI for diabetic retinopathy, nephropathy and neuropathy, where I lead the technical work. The first study, TriMV-Bench, is a harmonised diabetic-retinopathy grading benchmark across APTOS 2019, DeepDRiD, Messidor-2 and IDRiD that tests how models and their explanations hold up across datasets.",
+    "stack": [
+      "PyTorch",
+      "Vision Transformers",
+      "Explainable AI",
+      "Cross-dataset evaluation"
+    ],
+    "tags": [
+      "Medical Imaging",
+      "Research collaboration"
+    ]
+  },
+  {
+    "id": "face-pad",
+    "title": "FACE-PAD: Explainable Face Presentation Attack Detection",
+    "year": 2026,
+    "summary": "Planned research collaboration with Prof. Kiran Raja, NTNU, Norway, on face presentation attack detection that generalises to unseen attacks and capture devices and explains its decisions. Roadmap: a cross-dataset evaluation protocol with ISO/IEC 30107-3 metrics, then calibrated and explainable methods, then joint papers and funding proposals.",
+    "stack": [
+      "Biometrics",
+      "Self-supervised learning",
+      "Calibration",
+      "Explainable AI"
+    ],
+    "tags": [
+      "Security",
+      "Research collaboration"
+    ]
+  },
+  {
+    "id": "webforge",
+    "title": "WebForge: Interactive Web Development Tutorials",
+    "year": 2026,
+    "summary": "Tutorial site for my web development course at Coventry University Kazakhstan, covering HTML, CSS, JavaScript, Deno and MySQL with guided steps, split-screen labs and query labs.",
+    "stack": [
+      "Astro",
+      "JavaScript",
+      "Cloudflare Workers"
+    ],
+    "url": "https://webforge.aravinda-cv.workers.dev",
+    "tags": [
+      "Education"
+    ]
+  },
+  {
+    "id": "webforge-class",
+    "title": "WebForge Class: In-Lecture Coding Activities",
+    "year": 2026,
+    "summary": "Fifteen-minute coding and debugging activities used in every web development lecture, done individually, in pairs or in groups, so each theory session includes hands-on practice.",
+    "stack": [
+      "JavaScript",
+      "Cloudflare Workers"
+    ],
+    "url": "https://webforge-class.aravinda-cv.workers.dev",
+    "tags": [
+      "Education"
+    ]
+  },
+  {
     "id": "vichara",
     "title": "Vichara: Design-First Learning Platform for CS/DSA",
     "year": 2026,
     "summary": "A four-stage Design → Code → Trace → Reflect platform that asks students to show algorithmic understanding before they write code. Includes a line-by-line execution tracer, recursion call-stack visualisation and a Socratic tutor that guides without writing code for the student.",
-    "stack": ["FastAPI", "SQLAlchemy", "React", "Vite", "AST execution tracer"],
+    "stack": [
+      "FastAPI",
+      "SQLAlchemy",
+      "React",
+      "Vite",
+      "AST execution tracer"
+    ],
     "url": "https://bejewelled-youtiao-9bb2b7.netlify.app",
-    "tags": ["Education"]
+    "tags": [
+      "Education"
+    ]
   },
   {
     "id": "medvision-reflex",
     "title": "MedVision Reflex: Dermoscopy Diagnostic Support",
     "year": 2026,
     "summary": "Deployment of the DermSegClassify segmentation and classification research as a live diagnostic-support prototype, with a FastAPI inference backend behind a Cloudflare Tunnel.",
-    "stack": ["PyTorch", "FastAPI", "Cloudflare Pages", "Cloudflare Tunnel"],
+    "stack": [
+      "PyTorch",
+      "FastAPI",
+      "Cloudflare Pages",
+      "Cloudflare Tunnel"
+    ],
     "url": "https://medvision-reflex.pages.dev",
-    "tags": ["Medical Imaging"]
+    "tags": [
+      "Medical Imaging"
+    ]
   },
   {
     "id": "arcmed-v3",
     "title": "ARCMED V3: Dual-Encoder Skin Disease Classifier",
     "year": 2026,
     "summary": "Interface for the ARCMED research line: a Swin-T + EfficientNet-B3 dual-encoder skin disease classifier served through FastAPI.",
-    "stack": ["PyTorch", "Swin-T", "EfficientNet-B3", "FastAPI", "Cloudflare Workers"],
+    "stack": [
+      "PyTorch",
+      "Swin-T",
+      "EfficientNet-B3",
+      "FastAPI",
+      "Cloudflare Workers"
+    ],
     "url": "https://arcmed-ui.aravinda-cv.workers.dev",
-    "tags": ["Medical Imaging"]
+    "tags": [
+      "Medical Imaging"
+    ]
   },
   {
     "id": "soc-eye",
     "title": "SOC-Eye: SIEM Visual RAG Benchmark",
     "year": 2026,
     "summary": "Interactive benchmark comparing text-based and image-based retrieval-augmented generation for SIEM alert triage across 153,733 alerts drawn from NSL-KDD, CICIDS and CTU-13.",
-    "stack": ["FastAPI", "Chart.js", "RAG"],
+    "stack": [
+      "FastAPI",
+      "Chart.js",
+      "RAG"
+    ],
     "url": "https://huggingface.co/spaces/aravindagowda/siem-rag-benchmark",
-    "tags": ["Security", "RAG"]
+    "tags": [
+      "Security",
+      "RAG"
+    ]
   },
   {
     "id": "apex",
     "title": "APEX v3.0: AI-Assisted Course Exemption Review",
     "year": 2026,
     "summary": "Indexes 291 courses from institutional syllabus PDFs with a universal parser, then combines FAISS retrieval with LLM reasoning to support exemption review decisions.",
-    "stack": ["FastAPI", "React", "FAISS", "SentenceTransformers", "Claude API"],
+    "stack": [
+      "FastAPI",
+      "React",
+      "FAISS",
+      "SentenceTransformers",
+      "Claude API"
+    ],
     "repo": "https://github.com/aravindacv/mec-exemption-system",
-    "tags": ["Education", "RAG"]
+    "tags": [
+      "Education",
+      "RAG"
+    ]
   },
   {
     "id": "genai-classroom",
     "title": "GenAI Classroom: Multi-Modal Learning Platform",
     "year": 2026,
     "summary": "Classroom platform with four modes (Debate Arena, Code Lab, Teacher Studio, Research Supervisor) and a shared prompt refiner, working across four LLM providers.",
-    "stack": ["Groq", "Gemini", "OpenRouter", "Anthropic API", "Cloudflare Pages"],
+    "stack": [
+      "Groq",
+      "Gemini",
+      "OpenRouter",
+      "Anthropic API",
+      "Cloudflare Pages"
+    ],
     "url": "https://genai-classroom.pages.dev",
-    "tags": ["Education", "LLMs"]
+    "tags": [
+      "Education",
+      "LLMs"
+    ]
   },
   {
     "id": "expression-engine",
     "title": "Expression Engine: Real-Time Expression Recognition",
     "year": 2026,
     "summary": "Webcam-based facial blendshape detection driving a parametric anime-style reaction rig with a 48-expression set and text/voice-to-emoji mapping.",
-    "stack": ["MediaPipe", "SVG procedural rig", "Cloudflare Workers"],
+    "stack": [
+      "MediaPipe",
+      "SVG procedural rig",
+      "Cloudflare Workers"
+    ],
     "url": "https://expression-engine.refactornatc.workers.dev",
-    "tags": ["Computer Vision"]
+    "tags": [
+      "Computer Vision"
+    ]
   },
   {
     "id": "samvada",
     "title": "Samvada: AI Language Learning Companion",
     "year": 2026,
     "summary": "Language-learning app built around “Vani”, an adaptive companion covering 18 languages including Kannada, Tamil, Telugu and Malayalam, with voice input/output, role-play scenarios and a built-in translator.",
-    "stack": ["React", "Vite", "Speech I/O", "Multilingual NLP"],
-    "tags": ["Education", "NLP"]
+    "stack": [
+      "React",
+      "Vite",
+      "Speech I/O",
+      "Multilingual NLP"
+    ],
+    "tags": [
+      "Education",
+      "NLP"
+    ]
   },
   {
     "id": "translator",
     "title": "Multilingual AI Translator",
     "year": 2026,
     "summary": "Publicly accessible real-time translation web application.",
-    "stack": ["React", "NLP APIs", "Netlify"],
+    "stack": [
+      "React",
+      "NLP APIs",
+      "Netlify"
+    ],
     "url": "https://cva-multilingual-translator.netlify.app",
-    "tags": ["NLP"]
+    "tags": [
+      "NLP"
+    ]
   }
 ]

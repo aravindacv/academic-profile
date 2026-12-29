@@ -1,0 +1,34 @@
+[
+  {
+    "id": "p-rainfall-irrigation",
+    "title": "Predictive analysis system for IoT-driven precision rainfall estimation and irrigation control",
+    "number": "202441055943 A",
+    "office": "Indian Patent Office",
+    "status": "Published application",
+    "date": "2024-08-02"
+  },
+  {
+    "id": "p-action-recognition",
+    "title": "A system and method for human action recognition",
+    "number": "202441021074",
+    "office": "Indian Patent Office",
+    "status": "Published application",
+    "date": "2024-03-20"
+  },
+  {
+    "id": "p-surveillance",
+    "title": "Advanced integrated surveillance and action recognition",
+    "number": "202441017655",
+    "office": "Indian Patent Office",
+    "status": "Published application",
+    "date": "2024-03-12"
+  },
+  {
+    "id": "p-covid-gradcam",
+    "title": "A demystifying convolution neural networks using Grad-CAM for prediction of corona-virus disease (COVID-19) on X-ray images",
+    "number": "202041039501 A",
+    "office": "Indian Patent Office",
+    "status": "Published application",
+    "date": "2020"
+  }
+]

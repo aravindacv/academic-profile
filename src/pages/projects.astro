@@ -4,6 +4,7 @@ import ProfileLayout from '../layouts/ProfileLayout.astro';
 import { ext } from '../lib/site';
 
 const projects = (await getCollection('projects')).map((p) => p.data);
+const patents = (await getCollection('patents')).map((p) => p.data);
 ---
 <ProfileLayout title="Projects" description="Applied research and teaching platforms built and deployed by Dr Aravinda C. V.">
   <div class="page page--full">
@@ -23,6 +24,19 @@ const projects = (await getCollection('projects')).map((p) => p.data);
                 {p.repo && <a href={p.repo} {...ext}>Source code ↗</a>}
               </div>
             )}
+          </li>
+        ))}
+      </ul>
+    </section>
+
+    <section class="section" aria-labelledby="pt">
+      <div class="section-head"><h2 id="pt">Patents</h2></div>
+      <p class="lede">Published Indian patent applications arising from my research.</p>
+      <ul class="card-list grid-2">
+        {patents.map((t) => (
+          <li class="item-card">
+            <h3>{t.title}</h3>
+            <div class="sub">{t.office} · No. {t.number} · {t.status}, {t.date}</div>
           </li>
         ))}
       </ul>
